@@ -1,0 +1,15 @@
+out/
+.vscode/
+*.user
+*.suo
+*.log
+*.pdb
+*.obj
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+*.cache
+*.db
+.data/

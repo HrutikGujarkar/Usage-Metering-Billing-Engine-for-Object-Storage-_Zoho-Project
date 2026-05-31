@@ -1,0 +1,9 @@
+Package: vcpkg-tool-meson
+Version: 1.9.0
+Port-Version: 8
+Depends: vcpkg-cmake-get-vars
+Architecture: x64-windows
+Multi-Arch: same
+Abi: e08dc9a32aceeaba7d12af9b71e29bdaf6eb2642c280fe4287e38e754fdb9ee1
+Description: Meson build system
+Status: install ok installed

@@ -1,0 +1,58 @@
+Package: vcpkg-cmake-config
+Version: 2024-05-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: e68f581dd8b801c05e4fc2fe83236f9b0c2b61e891004152e9b040fdf9dfbdf1
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2024-04-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: fac4e0bf8d99471c442efbcaeff10a9ac0e80af22c6197b70e55549a229453b8
+Status: install ok installed
+
+Package: catch2
+Version: 3.15.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a43dcdc36516c296803664358d12ebcecc53f8eeadd82cebcb3f97b6254ff546
+Description: A modern, C++-native, test framework for unit-tests, TDD and BDD.
+Status: install ok installed
+
+Package: brotli
+Version: 1.2.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 5562ce3b78d7319c709e4c7af1d3f0713642891e6f306c6079e87ec40f5b6839
+Description: a generic-purpose lossless compression algorithm that compresses data using a combination of a modern variant of the LZ77 algorithm, Huffman coding and 2nd order context modeling.
+Status: install ok installed
+
+Package: cpp-httplib
+Version: 0.46.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a92dc3f8b4928f337a0cbde838c27f90ef32508302f22d25c9d8b80f74f06072
+Description: A single file C++11 header-only HTTP/HTTPS server and client library
+Default-Features: brotli
+Status: install ok installed
+
+Package: cpp-httplib
+Feature: brotli
+Depends: brotli
+Architecture: x64-windows
+Multi-Arch: same
+Description: Enables brotli compression support using brotli
+Status: install ok installed
+
+Package: vcpkg-cmake-get-vars
+Version: 2025-05-29
+Depends: vcpkg-cmake
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 233c616b28ea3d2762be8fc79b2febb92434fd84fc0d546a2a1c4c0688335c0d
+Status: install ok installed
+
